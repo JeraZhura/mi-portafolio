@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeral Zuñiga - Portafolio de Ingeniería</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="#inicio" class="nav__logo">JZ</a>
+            <div class="nav__links">
+                <a href="#inicio">Inicio</a>
+                <a href="#sobre-mi">Sobre mí</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+            <button id="btn-theme" class="btn-theme" aria-label="Cambiar tema">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <h1 class="hero__title">Hola, soy Jeral Jeremy Zuñiga Florez</h1>
+            <p class="hero__subtitle">Estudiante de Ingeniería de Sistemas (8vo Semestre) - Universidad Andina del Cusco.</p>
+        </section>
+
+        <section id="sobre-mi" class="about">
+            <h2>Sobre mí</h2>
+            <p>Soy un apasionado por el desarrollo de software y la creación de prototipos de hardware. Disfruto construyendo soluciones integrales, desde la configuración de servidores Linux hasta la programación de microcontroladores. Mi experiencia laboral en áreas de caja comercial me ha brindado una perspectiva práctica sobre la importancia de sistemas de facturación eficientes y robustos.</p>
+        </section>
+
+        <section id="habilidades" class="skills">
+            <h2>Habilidades Técnicas</h2>
+            <ul class="skills__list">
+                <li>Sistemas Embebidos (ESP32)</li>
+                <li>Desarrollo de Software (Flutter)</li>
+                <li>Administración Linux y Servidores Red</li>
+                <li>Mantenimiento y Reparación de Hardware</li>
+                <li>HTML5, CSS3, JavaScript Vanilla</li>
+            </ul>
+        </section>
+
+        <section id="proyectos" class="projects">
+            <h2>Mis Proyectos</h2>
+            <div class="projects__grid" id="contenedor-proyectos">
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <h2>Contacto</h2>
+            <form id="form-contacto" class="contact__form">
+                <input type="text" id="nombre" placeholder="Tu Nombre" required>
+                <input type="email" id="email" placeholder="Tu Correo Electrónico" required>
+                <textarea id="mensaje" placeholder="Tu Mensaje" rows="5" required></textarea>
+                <button type="submit" class="btn-submit">Enviar Mensaje</button>
+            </form>
+            <p id="form-status" class="form-status"></p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Jeral Zuñiga. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

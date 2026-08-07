@@ -1,0 +1,229 @@
+:root {
+    --color-bg: #f8fafc;
+    --color-text: #0f172a;
+    --color-primary: #0284c7; 
+    --color-secondary: #0369a1;
+    --color-accent: #38bdf8;
+    --color-card-bg: #ffffff;
+    --font-main: 'Inter', sans-serif;
+    --transition-speed: 0.3s;
+}
+
+[data-theme="dark"] {
+    --color-bg: #0f172a;
+    --color-text: #f8fafc;
+    --color-primary: #38bdf8;
+    --color-secondary: #7dd3fc;
+    --color-card-bg: #1e293b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+    transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+.header {
+    background-color: var(--color-card-bg);
+    padding: 1rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav__logo {
+    font-weight: 800;
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: var(--color-primary);
+}
+
+.nav__links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav__links a {
+    text-decoration: none;
+    color: var(--color-text);
+    font-weight: 600;
+    transition: color var(--transition-speed);
+}
+
+.nav__links a:hover {
+    color: var(--color-primary);
+}
+
+.btn-theme {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: transform var(--transition-speed);
+}
+
+.btn-theme:hover {
+    transform: scale(1.1);
+}
+
+section {
+    padding: 5rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2 {
+    margin-bottom: 2.5rem;
+    color: var(--color-primary);
+    text-align: center;
+    font-size: 2rem;
+}
+
+.hero {
+    text-align: center;
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, var(--color-bg) 0%, var(--color-card-bg) 100%);
+}
+
+.hero__title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.hero__subtitle {
+    font-size: 1.2rem;
+    color: var(--color-secondary);
+}
+
+.skills__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    list-style: none;
+}
+
+.skills__list li {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 0.6rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.projects__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background-color: var(--color-card-bg);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.card__tech {
+    font-size: 0.85rem;
+    color: var(--color-secondary);
+    font-weight: bold;
+    display: block;
+    margin: 0.8rem 0;
+}
+
+.contact__form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact__form input, .contact__form textarea {
+    padding: 1rem;
+    border: 1px solid var(--color-secondary);
+    border-radius: 8px;
+    font-family: inherit;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+.btn-submit {
+    padding: 1rem;
+    background-color: var(--color-primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background-color var(--transition-speed);
+}
+
+.btn-submit:hover {
+    background-color: var(--color-secondary);
+}
+
+.form-status {
+    text-align: center;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+.footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--color-card-bg);
+    margin-top: 4rem;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .hero__title {
+        font-size: 2rem;
+    }
+    .projects__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero__title {
+        font-size: 3.5rem;
+    }
+    section {
+        padding: 6rem 5%;
+    }
+}
